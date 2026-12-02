@@ -191,3 +191,5 @@ If a device has "reduce motion" switched on, particles and the gallery stay stil
 
 ## Typography
 Playfair Display (hero, events), Cormorant Garamond (mission, register, FAQ, footer, legal titles), Marcellus (about, gallery), Bodoni Moda (team, leaderboard) and Jost (navigation, buttons, body text), all from Google Fonts.
+
+- **Text ripple**: on laptops, headings, the hero tagline and the mission text wave around the mouse pointer; on phones, tapping text sends a ripple outward. Off when the device has reduce-motion on.
